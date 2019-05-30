@@ -12,6 +12,7 @@ A couple high level comments (see below for details):
 - Consider using raw strings
 - Consider using a loop instead of recursion 
 - Don't capitalise error strings (see [official recommendations](https://github.com/golang/go/wiki/CodeReviewComments#error-strings))
+- Use table driven tests to avoid repetition ([slide sample](https://github.com/anz-bank/go-slides/blob/master/samples/testing/basic/cases_test.go), [Dave Cheney post](https://dave.cheney.net/2019/05/07/prefer-table-driven-tests))
  
 ### PR description
 Please make sure you use proper [Markdown](https://guides.github.com/features/mastering-markdown/) ([cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)) in your PR description and fill it in accordingly:
