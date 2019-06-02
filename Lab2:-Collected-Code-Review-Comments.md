@@ -25,8 +25,8 @@ Fixes #<NEW-ISSUE-NUMBER>
 Review of colleague's PR #<PR-NUMBER>
 
 #### Changes proposed in this PR:
-- Implement Lab1 Fibonacci numbers
-- Test Lab1
+- Implement Lab2 Bubble sort
+- Test Lab2
 ```
 
 ### Commit messages
