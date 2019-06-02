@@ -43,13 +43,13 @@ Use `git rebase -i COMMIT-HASH` to rework your commits
 
 E.g. Change
 ```
-Lab 1 completed.
-Built fib code to binary
+Lab 2 completed.
+Built bubble sort code to binary
 ```
 to
 ```
-Complete Lab 1
-Build fib code to binary
+Complete Lab 2
+Build bubble sort code to binary
 ```
 
 ### Limit the number of commits to one or two
