@@ -14,12 +14,12 @@ This is easy to do accidentally  since this is a spot where some work can be don
 
 ## How to avoid it
 1. Don't delete other peoples labs on your machine.
-You won't even notice the new labs if you work mainly in the terminal, but in an IDE you will see more and more lab solutions pop up over time
+You won't even notice the new labs if you work mainly in the terminal, but in an IDE you will see more and more lab solutions pop up over time, which is annoying and can make it tempting to delete them.
 2. Only commit changes to your lab directory. You can commit specific files with `git add lab/username` to add only changes in your lab. You can also check what will get committed with `git status` before a commit.
 
 ## What to do if you accidentally commit that delete
 The best way to undo a commit is to rebase your good commits.
-1. First use `git log` or inspect your branch on github to find the bad commit
+1. First use `git log` or inspect your branch on GitHub to find the bad commit
 2. Then on your branch, do the following
 ```
 git rebase --onto commit-before-bad bad-commit branch-name
