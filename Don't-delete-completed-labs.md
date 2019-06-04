@@ -5,8 +5,8 @@ If you follow the instructions for the github PR process, it is easy to accident
 git checkout master
 git pull upstream master
 git checkout feature
-git rebase master
-// Delete other peoples' lab directories
+git rebase master  # merged labs will appear in your branch here
+# Delete other peoples' lab directories
 git push -f
 ```
 This is the same as the [go-course PR instructions](https://go-course.org/gocourse-2019-05-melbourne.slide#34), with the deleting of other peoples labs that can come between the `rebase` and the `push`.
