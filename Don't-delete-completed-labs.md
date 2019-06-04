@@ -9,7 +9,7 @@ git rebase master
 // Delete other peoples' lab directories
 git push -f
 ```
-This is the same as the [instructions on the slides](https://go-course.org/gocourse-2019-05-melbourne.slide#34), with the deleting of other peoples labs that can come between the `rebase` and the `push`.
+This is the same as the [go-course PR instructions](https://go-course.org/gocourse-2019-05-melbourne.slide#34), with the deleting of other peoples labs that can come between the `rebase` and the `push`.
 This is easy to do accidentally  since this is a spot where some work can be done, and if done in an IDE, can make it annoying to see other peoples labs pop up.
 
 ## How to avoid it
