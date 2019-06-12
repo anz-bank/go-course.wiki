@@ -5,6 +5,7 @@ A couple high level comments (see below for details):
 - Fix your PR description
 - Fix commit messages
 - Limit your number of commit messages to one or two
+- Respond to all review comments with `Don.` or `Rejected because...`
 - Don't forget to `git pull origin FEATURE-BRANCH` after `Update branch`
 - Don't commit commented out code
 - Don't use global variables that can be scoped local to functions
